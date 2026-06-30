@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/*.png
+ner-bert-model/
+logs/
+.env
+.DS_Store
+*.egg-info/
+venv/
